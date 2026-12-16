@@ -1,5 +1,8 @@
 # scrivener-binder
 
+[![CI](https://github.com/antquinonez/scrivener-binder/actions/workflows/ci.yml/badge.svg)](https://github.com/antquinonez/scrivener-binder/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-informational.svg)](LICENSE)
+
 MCP server for [Scrivener](https://www.literatureandlatte.com/scrivener/) projects:
 reading, writing, statistics, and a fiction-aware lint — for **both on-disk
 formats**: modern Scrivener 3 *and* the abandoned 1.x Linux/Windows beta.
@@ -52,7 +55,7 @@ unique title substring. Ambiguity returns the candidates instead of guessing.
 Any MCP-capable client that speaks stdio. With Vibe:
 
 ```bash
-git clone <this repo> && cd scrivener-binder
+git clone https://github.com/antquinonez/scrivener-binder && cd scrivener-binder
 vibe mcp add scrivener --transport stdio --command python3 --arg ./scrivener_mcp.py
 ```
 
