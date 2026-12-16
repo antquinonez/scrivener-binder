@@ -15,7 +15,7 @@ import sys, os, re, json, uuid, hashlib, zipfile, datetime, subprocess, shutil
 from xml.etree import ElementTree as ET
 
 SERVER_NAME = "scrivener-mcp"
-SERVER_VERSION = "1.0.0"
+SERVER_VERSION = "1.1.0"
 PROTOCOL_VERSION = "2024-11-05"
 BACKUP_DIR = os.environ.get("SCRIVENER_BINDER_BACKUP_DIR") or os.path.expanduser("~/.local/share/scrivener-mcp/backups")
 try:
@@ -987,6 +987,9 @@ def serve():
 
 
 def cli(argv):
+    if len(argv) >= 2 and argv[1] in ("--version", "-V"):
+        print("%s %s" % (SERVER_NAME, SERVER_VERSION))
+        return 0
     if len(argv) < 2:
         print("usage: scrivener_mcp.py <tool> '<json-args>'  |  (no args = MCP stdio server)")
         print("tools: " + ", ".join(sorted(TOOL_INDEX)))

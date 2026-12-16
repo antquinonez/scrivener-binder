@@ -79,7 +79,8 @@ python3 scrivener_mcp.py scriv_stats '{"project": "/path/to/Novel.scriv"}'
 python3 scrivener_mcp.py scriv_lint   '{"project": "/path/to/Novel.scriv", "extra_words": ["Yaldabaoth"]}'
 ```
 
-Run with no arguments to start the stdio MCP server.
+Run with no arguments to start the stdio MCP server. Check what is
+running with `python3 scrivener_mcp.py --version`.
 
 ### Configuration
 
